@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D 建模及 3D 列印｜第一、二堂課後重溫</title>
+<meta name="description" content="3D 建模及 3D 列印第一、二堂課後重溫：由生活小問題，做到自己的 3D 作品。">
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--ink:#16202b;--mut:#43536b;--blue:#1256d6;--line:#d7dee8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Noto Sans TC',sans-serif;background:var(--bg);color:var(--ink);font-size:19px;line-height:1.75}
+body.large{font-size:23px}body.contrast{--bg:#000;--card:#111;--ink:#fff;--mut:#eee;--blue:#8ec5ff;--line:#888}
+.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:#fff;color:#000;padding:.5rem;z-index:9}
+header,main,footer{max-width:920px;margin:auto;padding:1rem}nav a{margin-right:1rem}
+.tools{position:sticky;top:0;background:var(--card);border-bottom:2px solid var(--line);padding:.6rem 1rem;z-index:5}
+button{font:inherit;padding:.45rem .8rem;border-radius:.6rem;border:2px solid var(--blue);background:var(--card);color:var(--ink);cursor:pointer;margin:.2rem}
+section,.card{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1.2rem;margin:1rem 0}
+h1{font-size:2.2rem;line-height:1.25}h2{font-size:1.7rem}.muted{color:var(--mut)}a{color:var(--blue)}
+:focus-visible{outline:4px solid #f5a400;outline-offset:2px}svg{max-width:100%;height:auto}details{margin:.8rem 0}summary{font-weight:700;cursor:pointer}
+</style></head><body>
+<a class="skip" href="#main">跳到主要內容</a>
+<div class="tools" role="region" aria-label="無障礙工具"><strong>無障礙工具</strong>
+<button type="button" onclick="document.body.classList.toggle('large')">放大文字</button>
+<button type="button" onclick="document.body.classList.toggle('contrast')">高對比</button>
+<button type="button" id="read">朗讀本頁</button>
+<button type="button" onclick="speechSynthesis.cancel()">停止朗讀</button></div>
+<header><p class="muted">第一、二堂課後重溫 · Tinkercad · 3D 列印</p>
+<h1>由生活小問題，做到自己的 3D 作品</h1>
+<p>這頁把兩堂課的重點重新整理成容易閱讀、容易聆聽的版本。你可以按自己的速度重溫，不需要一次看完。</p>
+<nav aria-label="本頁目錄"><a href="#lesson-1">第一堂</a><a href="#lesson-2">第二堂</a><a href="#videos">影片重溫</a><a href="#check">快速自我檢查</a></nav>
+<figure role="img" aria-label="Tinkercad 工作區示意圖：左邊是形狀工具，中間是工作平面，右邊是調整尺寸和位置的設定。">
+<svg viewBox="0 0 800 360" aria-hidden="true"><rect width="800" height="360" rx="20" fill="#eaf1ff"/><rect x="30" y="40" width="150" height="280" rx="12" fill="#fff"/><circle cx="105" cy="110" r="35" fill="#f5a400"/><rect x="65" y="175" width="80" height="60" fill="#1256d6"/><polygon points="105,255 145,315 65,315" fill="#2e9e62"/><rect x="210" y="60" width="380" height="240" rx="12" fill="#fff" stroke="#9db8dd"/><path d="M230 260 L400 180 L570 260 L400 300 Z" fill="#cfe0ff"/><rect x="350" y="120" width="100" height="90" fill="#1256d6"/><rect x="620" y="40" width="150" height="280" rx="12" fill="#fff"/><rect x="645" y="80" width="100" height="18" fill="#43536b"/><rect x="645" y="130" width="100" height="18" fill="#43536b"/><rect x="645" y="180" width="100" height="18" fill="#43536b"/></svg>
+<figcaption class="muted">Tinkercad 工作區示意：形狀工具、工作平面、尺寸與位置設定。</figcaption></figure></header>
+<main id="main">
+<section id="lesson-1"><h2>第一堂：認識 Tinkercad，做出第一個模型</h2>
+<p>第一堂的目標，是熟悉 3D 工作區，學會把簡單形狀放上工作平面、移動、放大縮小，並組合出一個完整的小作品。</p>
+<h3>你已經學會的事情</h3><ul>
+<li>進入 Tinkercad，建立一個新的 3D 設計。</li><li>把長方體、圓柱體、球體等基本形狀拖到工作平面。</li>
+<li>選取形狀，拖動箭嘴改變位置、長度、闊度和高度。</li><li>複製形狀、對齊形狀，並用群組功能把幾個部分合成一件作品。</li><li>用「孔洞」形狀挖空或切走不需要的部分。</li></ul>
+<h3>記住三個動作</h3><ol><li><strong>選取：</strong>先點選要修改的形狀。</li><li><strong>調整：</strong>看清楚尺寸數字，再慢慢拖動。</li><li><strong>檢查：</strong>轉動視角，從前面、側面和上面檢查作品。</li></ol>
+<p>如果形狀不見了，先不要緊張。放大或縮小畫面，檢查自己是不是選錯了形狀，再按復原鍵回到上一步。</p></section>
+<section id="lesson-2"><h2>第二堂：把想法變成可以列印的作品</h2>
+<p>第二堂由「想做甚麼」開始：先想作品的用途和大小，再設計、檢查，最後準備列印。</p>
+<h3>設計前先想一想</h3><ul>
+<li>這件作品是給誰用的？要解決甚麼生活小問題？</li><li>作品大概要多大？太細的部分可能不容易列印。</li><li>作品需要站得穩嗎？底部是否平坦？</li><li>有沒有太薄、太尖或懸空的部分？</li></ul>
+<h3>列印前檢查</h3><ol>
+<li>作品所有部分都連接好，沒有分離的小碎件。</li><li>尺寸正確，單位沒有弄錯。</li><li>把模型匯出成 STL 檔案。</li><li>在切片軟件中檢查方向、支撐和預計列印時間。</li><li>確認材料和列印機狀態後，才開始列印。</li></ol>
+<p>列印完成後，等作品冷卻才取下。小心處理支撐和邊緣，必要時請老師或職員協助。</p></section>
+<section id="videos"><h2>影片重溫</h2>
+<p>原網站的兩段影片（第一堂 13 秒、第二堂 16 秒）未能直接搬移到 GitHub；請在原網站觀看：<a href="https://3d-lessons-accessible.giant-blender.workers.dev/#videos">開啟原網站影片重溫部分</a>。以下提供完整文字稿。</p>
+<article class="card"><h3>第一堂影片文字稿</h3><details><summary>展開文字稿</summary>
+<p>歡迎來到 3D 建模及 3D 列印課程。第一堂，我們會認識 Tinkercad 工作區，學會加入基本形狀、調整大小和位置，並把幾個形狀組合成自己的第一件 3D 作品。記住：先選取，再調整，最後從不同角度檢查。</p></details></article>
+<article class="card"><h3>第二堂影片文字稿</h3><details><summary>展開文字稿</summary>
+<p>第二堂，我們由生活小問題出發，想清楚作品的用途和大小，再完成設計。列印前要檢查尺寸、連接和底部是否平坦，匯出 STL 檔案，並在切片軟件中確認方向和支撐。完成後，耐心等待列印和冷卻。</p></details></article></section>
+<section id="check"><h2>快速自我檢查</h2>
+<details><summary>1. 我怎樣把形狀放上工作平面？</summary><p>在形狀工具中選取形狀，把它拖到工作平面上，再點選形狀調整位置和尺寸。</p></details>
+<details><summary>2. 群組功能有甚麼用？</summary><p>群組可以把幾個形狀合成一件作品，方便一起移動和檢查；「孔洞」形狀在群組後可以切走不需要的部分。</p></details>
+<details><summary>3. 列印前最重要的檢查是甚麼？</summary><p>檢查尺寸、所有部分是否連接、底部是否平坦，並確認匯出的 STL 檔案和切片設定正確。</p></details>
+<details><summary>4. 作品列印完成後應該怎樣做？</summary><p>等作品冷卻後才取下，小心處理支撐和邊緣，需要時請老師或職員協助。</p></details></section>
+</main><footer><p class="muted">3D 建模及 3D 列印｜第一、二堂課後重溫。原網站：<a href="https://3d-lessons-accessible.giant-blender.workers.dev/">3d-lessons-accessible.giant-blender.workers.dev</a></p></footer>
+<script>document.getElementById('read').addEventListener('click',function(){speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(document.querySelector('main').innerText);u.lang='zh-HK';speechSynthesis.speak(u);});</script>
+</body></html>
