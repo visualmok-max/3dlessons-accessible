@@ -1,0 +1,42 @@
+name: Copy original site
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch site and same-origin assets
+        run: |
+          python3 - <<'PY'
+          import re, os, urllib.request, urllib.parse
+          base='https://3d-lessons-accessible.giant-blender.workers.dev/'
+          req=urllib.request.Request(base, headers={'User-Agent':'Mozilla/5.0'})
+          html=urllib.request.urlopen(req, timeout=60).read()
+          print('index bytes', len(html))
+          assert b'3D' in html and len(html)>2000, html[:500]
+          open('index.html','wb').write(html)
+          text=html.decode('utf-8','ignore')
+          urls=set(re.findall(r"(?:src|href|poster)=[\"']([^\"'#]+)[\"']", text))
+          for u in sorted(urls):
+              full=urllib.parse.urljoin(base,u)
+              if not full.startswith(base): continue
+              path=urllib.parse.urlparse(full).path.lstrip('/')
+              if not path or path.endswith('/'): continue
+              try:
+                  data=urllib.request.urlopen(urllib.request.Request(full,headers={'User-Agent':'Mozilla/5.0'}),timeout=120).read()
+              except Exception as e:
+                  print('FAILED',full,e); continue
+              os.makedirs(os.path.dirname(path) or '.',exist_ok=True)
+              open(path,'wb').write(data)
+              print('saved',path,len(data))
+          PY
+      - name: Commit copied site
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -A
+          git commit -m 'Copy site from workers.dev' || echo 'No changes'
+          git push
